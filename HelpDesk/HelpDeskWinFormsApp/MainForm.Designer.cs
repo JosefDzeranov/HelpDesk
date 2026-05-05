@@ -122,7 +122,7 @@
             // 
             statusStrip.ImageScalingSize = new System.Drawing.Size(20, 20);
             statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { userNameToolStripStatusLabel, loginToolStripStatusLabel });
-            statusStrip.Location = new System.Drawing.Point(0, 853);
+            statusStrip.Location = new System.Drawing.Point(0, 847);
             statusStrip.Name = "statusStrip";
             statusStrip.Padding = new System.Windows.Forms.Padding(1, 0, 16, 0);
             statusStrip.Size = new System.Drawing.Size(1454, 22);
@@ -172,7 +172,7 @@
             // 
             splitContainer.Panel2.Controls.Add(listTTDataGridView);
             splitContainer.Panel2.Resize += SplitContainer_Panel2_Resize;
-            splitContainer.Size = new System.Drawing.Size(1454, 823);
+            splitContainer.Size = new System.Drawing.Size(1454, 817);
             splitContainer.SplitterDistance = 168;
             splitContainer.SplitterWidth = 5;
             splitContainer.TabIndex = 2;
@@ -276,7 +276,7 @@
             // 
             AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            ClientSize = new System.Drawing.Size(1454, 875);
+            ClientSize = new System.Drawing.Size(1454, 869);
             Controls.Add(splitContainer);
             Controls.Add(statusStrip);
             Controls.Add(menuStrip);

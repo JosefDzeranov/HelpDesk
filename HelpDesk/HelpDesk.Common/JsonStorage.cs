@@ -128,7 +128,7 @@ namespace HelpDesk.Common
             }
             else
             {
-                return JsonProvider.Deserialize<TrubleTicket>(trubleTicketsFileName);
+                return trubleTickets;
             }
         }
 
