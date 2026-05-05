@@ -29,7 +29,7 @@ namespace HelpDeskWinFormsApp
                 return;
             }
 
-            if (!provider.IsCorrectLoginPassword(LoginTextBox.Text, PasswordTextBox.Text))
+            if (provider.IsCorrectLoginPassword(LoginTextBox.Text, PasswordTextBox.Text))
             {
                 e.Cancel = true;
                 MessageBox.Show("Неверный логин или пароль", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
