@@ -23,6 +23,19 @@ namespace HelpDeskWinFormsApp
                 return;
             }
 
+            if (passwordTextBox.Text != replyPasswordTextBox.Text)
+            {
+                MessageBox.Show("Пароли не совпадают попробуйте еще раз!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+
+                e.Cancel = true;
+
+                replyPasswordTextBox.Clear();
+                replyPasswordTextBox.Focus();
+
+                return;
+            }
+
+
             var user = new User
             {
                 Name = nameTextBox.Text,
