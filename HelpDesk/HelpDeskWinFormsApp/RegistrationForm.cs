@@ -25,16 +25,29 @@ namespace HelpDeskWinFormsApp
 
             if (passwordTextBox.Text != replyPasswordTextBox.Text)
             {
-                MessageBox.Show("Пароли не совпадают попробуйте еще раз!", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                MessageBox.Show("Пароли не совпадают попробуйте еще раз!", 
+                    "Ошибка",
+                    MessageBoxButtons.OK, 
+                    MessageBoxIcon.Warning);
 
                 e.Cancel = true;
 
                 replyPasswordTextBox.Clear();
-                replyPasswordTextBox.Focus();
 
                 return;
             }
 
+            if (!IsValidEmail(emailTextBox.Text))
+            {
+                MessageBox.Show("Введите корректный email (например, user@example.com)",
+                       "Ошибка",
+                       MessageBoxButtons.OK,
+                       MessageBoxIcon.Warning);
+
+                e.Cancel = true;
+                emailTextBox.Clear();
+                return;
+            }
 
             var user = new User
             {
@@ -45,6 +58,34 @@ namespace HelpDeskWinFormsApp
             };
 
             provider.AddUser(user);
+        }
+
+        private bool IsValidEmail(string email)
+        {
+            if (string.IsNullOrWhiteSpace(email))
+            {
+                return false;
+            }
+
+            if (!email.Contains('@'))
+            {
+                return false;
+            }
+
+            var atIndex = email.IndexOf("@");
+            var afterAt = email.Substring(atIndex + 1);
+
+            if (!afterAt.Contains("."))
+            {
+                return false;
+            }
+
+            if (afterAt.IndexOf('.') == 0)
+            {
+                return false;
+            }
+
+            return true;
         }
     }
 }
