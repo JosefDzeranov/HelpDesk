@@ -46,26 +46,28 @@ namespace HelpDeskWinFormsApp
             // LoginTextBox
             // 
             LoginTextBox.Enabled = false;
-            LoginTextBox.Location = new System.Drawing.Point(12, 75);
+            LoginTextBox.Location = new System.Drawing.Point(14, 100);
+            LoginTextBox.Margin = new Padding(3, 4, 3, 4);
             LoginTextBox.Name = "LoginTextBox";
-            LoginTextBox.Size = new System.Drawing.Size(279, 23);
+            LoginTextBox.Size = new System.Drawing.Size(318, 27);
             LoginTextBox.TabIndex = 0;
             // 
             // PasswordTextBox
             // 
             PasswordTextBox.Enabled = false;
-            PasswordTextBox.Location = new System.Drawing.Point(12, 139);
+            PasswordTextBox.Location = new System.Drawing.Point(14, 185);
+            PasswordTextBox.Margin = new Padding(3, 4, 3, 4);
             PasswordTextBox.Name = "PasswordTextBox";
-            PasswordTextBox.Size = new System.Drawing.Size(279, 23);
+            PasswordTextBox.Size = new System.Drawing.Size(318, 27);
             PasswordTextBox.TabIndex = 1;
             PasswordTextBox.UseSystemPasswordChar = true;
             // 
             // label1
             // 
             label1.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            label1.Location = new System.Drawing.Point(12, 42);
+            label1.Location = new System.Drawing.Point(14, 56);
             label1.Name = "label1";
-            label1.Size = new System.Drawing.Size(279, 30);
+            label1.Size = new System.Drawing.Size(319, 40);
             label1.TabIndex = 2;
             label1.Text = "&Логин";
             label1.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -73,9 +75,9 @@ namespace HelpDeskWinFormsApp
             // label2
             // 
             label2.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            label2.Location = new System.Drawing.Point(12, 101);
+            label2.Location = new System.Drawing.Point(14, 135);
             label2.Name = "label2";
-            label2.Size = new System.Drawing.Size(279, 35);
+            label2.Size = new System.Drawing.Size(319, 47);
             label2.TabIndex = 3;
             label2.Text = "&Пароль";
             label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
@@ -84,9 +86,10 @@ namespace HelpDeskWinFormsApp
             // 
             loginButton.DialogResult = DialogResult.OK;
             loginButton.Enabled = false;
-            loginButton.Location = new System.Drawing.Point(12, 202);
+            loginButton.Location = new System.Drawing.Point(14, 269);
+            loginButton.Margin = new Padding(3, 4, 3, 4);
             loginButton.Name = "loginButton";
-            loginButton.Size = new System.Drawing.Size(279, 33);
+            loginButton.Size = new System.Drawing.Size(319, 44);
             loginButton.TabIndex = 4;
             loginButton.Text = "&Вход";
             loginButton.UseVisualStyleBackColor = true;
@@ -94,9 +97,10 @@ namespace HelpDeskWinFormsApp
             // cancelButton
             // 
             cancelButton.DialogResult = DialogResult.Cancel;
-            cancelButton.Location = new System.Drawing.Point(12, 280);
+            cancelButton.Location = new System.Drawing.Point(14, 373);
+            cancelButton.Margin = new Padding(3, 4, 3, 4);
             cancelButton.Name = "cancelButton";
-            cancelButton.Size = new System.Drawing.Size(279, 33);
+            cancelButton.Size = new System.Drawing.Size(319, 44);
             cancelButton.TabIndex = 5;
             cancelButton.Text = "В&ыход";
             cancelButton.UseVisualStyleBackColor = true;
@@ -104,9 +108,10 @@ namespace HelpDeskWinFormsApp
             // registrationButton
             // 
             registrationButton.Enabled = false;
-            registrationButton.Location = new System.Drawing.Point(12, 241);
+            registrationButton.Location = new System.Drawing.Point(14, 321);
+            registrationButton.Margin = new Padding(3, 4, 3, 4);
             registrationButton.Name = "registrationButton";
-            registrationButton.Size = new System.Drawing.Size(279, 33);
+            registrationButton.Size = new System.Drawing.Size(319, 44);
             registrationButton.TabIndex = 6;
             registrationButton.Text = "&Регистрация";
             registrationButton.UseVisualStyleBackColor = true;
@@ -114,10 +119,12 @@ namespace HelpDeskWinFormsApp
             // 
             // menuStrip1
             // 
+            menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             menuStrip1.Items.AddRange(new ToolStripItem[] { файлToolStripMenuItem });
             menuStrip1.Location = new System.Drawing.Point(0, 0);
             menuStrip1.Name = "menuStrip1";
-            menuStrip1.Size = new System.Drawing.Size(303, 24);
+            menuStrip1.Padding = new Padding(7, 3, 0, 3);
+            menuStrip1.Size = new System.Drawing.Size(346, 30);
             menuStrip1.TabIndex = 9;
             menuStrip1.Text = "menuStrip1";
             // 
@@ -125,23 +132,23 @@ namespace HelpDeskWinFormsApp
             // 
             файлToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { exitToolStripMenuItem });
             файлToolStripMenuItem.Name = "файлToolStripMenuItem";
-            файлToolStripMenuItem.Size = new System.Drawing.Size(48, 20);
+            файлToolStripMenuItem.Size = new System.Drawing.Size(59, 24);
             файлToolStripMenuItem.Text = "&Файл";
             // 
             // exitToolStripMenuItem
             // 
             exitToolStripMenuItem.Name = "exitToolStripMenuItem";
-            exitToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
+            exitToolStripMenuItem.Size = new System.Drawing.Size(136, 26);
             exitToolStripMenuItem.Text = "&Выход";
             exitToolStripMenuItem.Click += ExitToolStripMenuItem_Click;
             // 
             // AuthorizationFrom
             // 
             AcceptButton = loginButton;
-            AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
+            AutoScaleDimensions = new System.Drawing.SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             CancelButton = cancelButton;
-            ClientSize = new System.Drawing.Size(303, 328);
+            ClientSize = new System.Drawing.Size(346, 442);
             ControlBox = false;
             Controls.Add(registrationButton);
             Controls.Add(cancelButton);
@@ -153,6 +160,7 @@ namespace HelpDeskWinFormsApp
             Controls.Add(menuStrip1);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MainMenuStrip = menuStrip1;
+            Margin = new Padding(3, 4, 3, 4);
             Name = "AuthorizationFrom";
             ShowIcon = false;
             StartPosition = FormStartPosition.CenterScreen;

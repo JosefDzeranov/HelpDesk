@@ -86,7 +86,7 @@ namespace HelpDeskWinFormsApp
             }
             else
             {
-                provider.UpdateUser(user);
+                provider.UpdateUser(user, functionComboBox.Text, deparmentComboBox.Text);
             }
         }
 

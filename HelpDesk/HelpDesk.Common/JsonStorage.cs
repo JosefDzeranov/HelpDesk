@@ -29,7 +29,7 @@ namespace HelpDesk.Common
                 return false;
             }
 
-            return user.Password != Methods.GetHashMD5(password);
+            return user.Password == Methods.GetHashMD5(password);
         }
 
         public User GetUser(string login)
@@ -128,7 +128,7 @@ namespace HelpDesk.Common
             }
             else
             {
-                return JsonProvider.Deserialize<TrubleTicket>(trubleTicketsFileName);
+                return trubleTickets;
             }
         }
 
@@ -226,11 +226,24 @@ namespace HelpDesk.Common
             JsonProvider.Serialize(sortedUsers, usersFileName);
         }
 
-        public void UpdateUser(User user)
+        public void UpdateUser(User user, string function, string department)
         {
             var users = GetAllUsers();
             users.RemoveAll(x => x.Id == user.Id);
-            users.Add(user);
+
+            var convertedUser = new User
+            {
+                Id = user.Id,
+                Name = user.Name,
+                Login = user.Login,
+                Password = user.Password,
+                Email = user.Email,
+                IsEmployee = true,
+                Function = function,
+                Department = department
+            };
+
+            users.Add(convertedUser);
 
             var sortedUsers = users.OrderBy(x => x.Id).ToList();
 

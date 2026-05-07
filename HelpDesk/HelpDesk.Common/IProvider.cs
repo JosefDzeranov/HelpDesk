@@ -17,6 +17,6 @@ namespace HelpDesk.Common
         void ChangeStatusTrubleTicket(int id, string staatus, int resolveUserId);
         void ChangeUserToEmployee(User user, string function, string department);
         void ChangeEmployeeToUser(User user);
-        void UpdateUser(User user);
+        void UpdateUser(User user , string function, string department);
     }
 }
