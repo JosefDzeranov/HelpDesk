@@ -28,94 +28,101 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.userNameTextBox = new System.Windows.Forms.TextBox();
-            this.label2 = new System.Windows.Forms.Label();
-            this.trubleRichTextBox = new System.Windows.Forms.RichTextBox();
-            this.createTrubleTicketButton = new System.Windows.Forms.Button();
-            this.cancelButton = new System.Windows.Forms.Button();
-            this.SuspendLayout();
+            label1 = new System.Windows.Forms.Label();
+            userNameTextBox = new System.Windows.Forms.TextBox();
+            label2 = new System.Windows.Forms.Label();
+            trubleRichTextBox = new System.Windows.Forms.RichTextBox();
+            createTrubleTicketButton = new System.Windows.Forms.Button();
+            cancelButton = new System.Windows.Forms.Button();
+            SuspendLayout();
             // 
             // label1
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.label1.Location = new System.Drawing.Point(12, 9);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(192, 30);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "Имя пользователя";
+            label1.AutoSize = true;
+            label1.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            label1.Location = new System.Drawing.Point(17, 15);
+            label1.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            label1.Name = "label1";
+            label1.Size = new System.Drawing.Size(290, 45);
+            label1.TabIndex = 0;
+            label1.Text = "Имя пользователя";
             // 
             // userNameTextBox
             // 
-            this.userNameTextBox.Location = new System.Drawing.Point(200, 16);
-            this.userNameTextBox.Name = "userNameTextBox";
-            this.userNameTextBox.ReadOnly = true;
-            this.userNameTextBox.Size = new System.Drawing.Size(190, 23);
-            this.userNameTextBox.TabIndex = 1;
+            userNameTextBox.Location = new System.Drawing.Point(300, 27);
+            userNameTextBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            userNameTextBox.Name = "userNameTextBox";
+            userNameTextBox.ReadOnly = true;
+            userNameTextBox.Size = new System.Drawing.Size(256, 31);
+            userNameTextBox.TabIndex = 1;
             // 
             // label2
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
-            this.label2.Location = new System.Drawing.Point(12, 42);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(258, 30);
-            this.label2.TabIndex = 2;
-            this.label2.Text = "Опишите вашу проблему";
+            label2.AutoSize = true;
+            label2.Font = new System.Drawing.Font("Segoe UI", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point);
+            label2.Location = new System.Drawing.Point(17, 70);
+            label2.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
+            label2.Name = "label2";
+            label2.Size = new System.Drawing.Size(394, 45);
+            label2.TabIndex = 2;
+            label2.Text = "Опишите вашу проблему";
             // 
             // trubleRichTextBox
             // 
-            this.trubleRichTextBox.Location = new System.Drawing.Point(12, 75);
-            this.trubleRichTextBox.Name = "trubleRichTextBox";
-            this.trubleRichTextBox.Size = new System.Drawing.Size(378, 241);
-            this.trubleRichTextBox.TabIndex = 3;
-            this.trubleRichTextBox.Text = "";
-            this.trubleRichTextBox.TextChanged += new System.EventHandler(this.TrubleRichTextBox_TextChanged);
+            trubleRichTextBox.Location = new System.Drawing.Point(17, 125);
+            trubleRichTextBox.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            trubleRichTextBox.Name = "trubleRichTextBox";
+            trubleRichTextBox.Size = new System.Drawing.Size(538, 399);
+            trubleRichTextBox.TabIndex = 3;
+            trubleRichTextBox.Text = "";
+            trubleRichTextBox.TextChanged += TrubleRichTextBox_TextChanged;
             // 
             // createTrubleTicketButton
             // 
-            this.createTrubleTicketButton.DialogResult = System.Windows.Forms.DialogResult.OK;
-            this.createTrubleTicketButton.Enabled = false;
-            this.createTrubleTicketButton.Location = new System.Drawing.Point(12, 322);
-            this.createTrubleTicketButton.Name = "createTrubleTicketButton";
-            this.createTrubleTicketButton.Size = new System.Drawing.Size(378, 34);
-            this.createTrubleTicketButton.TabIndex = 4;
-            this.createTrubleTicketButton.Text = "&Создать заявку";
-            this.createTrubleTicketButton.UseVisualStyleBackColor = true;
+            createTrubleTicketButton.DialogResult = System.Windows.Forms.DialogResult.OK;
+            createTrubleTicketButton.Enabled = false;
+            createTrubleTicketButton.Location = new System.Drawing.Point(17, 537);
+            createTrubleTicketButton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            createTrubleTicketButton.Name = "createTrubleTicketButton";
+            createTrubleTicketButton.Size = new System.Drawing.Size(540, 57);
+            createTrubleTicketButton.TabIndex = 4;
+            createTrubleTicketButton.Text = "&Создать заявку";
+            createTrubleTicketButton.UseVisualStyleBackColor = true;
             // 
             // cancelButton
             // 
-            this.cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
-            this.cancelButton.Location = new System.Drawing.Point(12, 362);
-            this.cancelButton.Name = "cancelButton";
-            this.cancelButton.Size = new System.Drawing.Size(378, 34);
-            this.cancelButton.TabIndex = 5;
-            this.cancelButton.Text = "&Отмена";
-            this.cancelButton.UseVisualStyleBackColor = true;
+            cancelButton.DialogResult = System.Windows.Forms.DialogResult.Cancel;
+            cancelButton.Location = new System.Drawing.Point(17, 603);
+            cancelButton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            cancelButton.Name = "cancelButton";
+            cancelButton.Size = new System.Drawing.Size(540, 57);
+            cancelButton.TabIndex = 5;
+            cancelButton.Text = "&Отмена";
+            cancelButton.UseVisualStyleBackColor = true;
             // 
             // AddTrubleTicketForm
             // 
-            this.AcceptButton = this.createTrubleTicketButton;
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.CancelButton = this.cancelButton;
-            this.ClientSize = new System.Drawing.Size(402, 404);
-            this.Controls.Add(this.cancelButton);
-            this.Controls.Add(this.createTrubleTicketButton);
-            this.Controls.Add(this.trubleRichTextBox);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.userNameTextBox);
-            this.Controls.Add(this.label1);
-            this.MaximizeBox = false;
-            this.MinimizeBox = false;
-            this.Name = "AddTrubleTicketForm";
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "HelpDesk Создание заявки";
-            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.AddTrubleTicketForm_FormClosing);
-            this.Shown += new System.EventHandler(this.AddTrubleTicketForm_Shown);
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AcceptButton = createTrubleTicketButton;
+            AutoScaleDimensions = new System.Drawing.SizeF(10F, 25F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            CancelButton = cancelButton;
+            ClientSize = new System.Drawing.Size(574, 673);
+            Controls.Add(cancelButton);
+            Controls.Add(createTrubleTicketButton);
+            Controls.Add(trubleRichTextBox);
+            Controls.Add(label2);
+            Controls.Add(userNameTextBox);
+            Controls.Add(label1);
+            Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            MaximizeBox = false;
+            MinimizeBox = false;
+            Name = "AddTrubleTicketForm";
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            Text = "HelpDesk Создание заявки";
+            FormClosing += AddTrubleTicketForm_FormClosing;
+            Shown += AddTrubleTicketForm_Shown;
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

@@ -7,7 +7,7 @@ namespace HelpDeskWinFormsApp
 {
     public partial class AddTrubleTicketForm : Form
     {
-        User user;
+        private readonly User user;
         private readonly IProvider provider;
 
         public AddTrubleTicketForm(User user, IProvider provider)

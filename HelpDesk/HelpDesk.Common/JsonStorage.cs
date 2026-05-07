@@ -1,14 +1,14 @@
 ﻿using HelpDesk.Common.Models;
-using System.Collections.Generic;
 using System;
+using System.Collections.Generic;
 using System.Linq;
 
 namespace HelpDesk.Common
 {
     public class JsonStorage : IProvider
     {
-        private string usersFileName = "users.json";
-        private string trubleTicketsFileName = "trubleTicket.json";
+        private readonly string usersFileName = "users.json";
+        private readonly string trubleTicketsFileName = "trubleTicket.json";
 
         public bool IsCorrectLoginPassword(string login, string password)
         {

@@ -22,12 +22,12 @@ namespace HelpDesk.Common.System
         /// <summary>
         /// Словарь с созданными подсистемами
         /// </summary>
-        private static Dictionary<Type, object> _systems = new Dictionary<Type, object>(32);
+        private static readonly Dictionary<Type, object> _systems = new(32);
 
         /// <summary>
         /// Словарь с функциями для создания подсистем
         /// </summary>
-        private static Dictionary<Type, Func<object>> _creators = new Dictionary<Type, Func<object>>(32);
+        private static readonly Dictionary<Type, Func<object>> _creators = new(32);
 
         private static bool _getConstructsSystem;
 
@@ -87,7 +87,7 @@ namespace HelpDesk.Common.System
             Type type = typeof(T);
 
             if (_getConstructsSystem)
-            {                
+            {
                 return null;
             }
 
@@ -96,7 +96,7 @@ namespace HelpDesk.Common.System
             {
                 Func<object> creator;
                 if (!_creators.TryGetValue(type, out creator))
-                {                    
+                {
                     return null;
                 }
                 _getConstructsSystem = true;

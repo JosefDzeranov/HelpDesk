@@ -6,12 +6,12 @@ namespace HelpDeskWinFormsApp
 {
     public partial class TrubleTicketForm : Form
     {
-        int ticketId;
-        TrubleTicket trubleTicket;
-        User userCreate;
-        bool isEmployee;
-        int resolveUserId;
-        string lastStatus;
+        private readonly int ticketId;
+        private TrubleTicket trubleTicket;
+        private User userCreate;
+        private readonly bool isEmployee;
+        private readonly int resolveUserId;
+        private string lastStatus;
         private readonly IProvider provider;
 
         public TrubleTicketForm(int ticketId, bool isEmployee, int resolveUserId, IProvider provider)

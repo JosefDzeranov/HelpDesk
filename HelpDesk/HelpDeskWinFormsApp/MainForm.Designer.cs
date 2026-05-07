@@ -36,199 +36,196 @@
             System.Windows.Forms.TreeNode treeNode6 = new System.Windows.Forms.TreeNode("В работе");
             System.Windows.Forms.TreeNode treeNode7 = new System.Windows.Forms.TreeNode("Выполнен");
             System.Windows.Forms.TreeNode treeNode8 = new System.Windows.Forms.TreeNode("Отклонен");
-            System.Windows.Forms.TreeNode treeNode9 = new System.Windows.Forms.TreeNode("Статус ТТ", new System.Windows.Forms.TreeNode[] {
-            treeNode5,
-            treeNode6,
-            treeNode7,
-            treeNode8});
-            System.Windows.Forms.TreeNode treeNode10 = new System.Windows.Forms.TreeNode("Лента ТТ", new System.Windows.Forms.TreeNode[] {
-            treeNode1,
-            treeNode2,
-            treeNode3,
-            treeNode4,
-            treeNode9});
-            this.menuStrip = new System.Windows.Forms.MenuStrip();
-            this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.userNameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.refreshToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.statusStrip = new System.Windows.Forms.StatusStrip();
-            this.userNameToolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
-            this.loginToolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
-            this.splitContainer = new System.Windows.Forms.SplitContainer();
-            this.editUserButton = new System.Windows.Forms.Button();
-            this.addTrubleTicketbutton = new System.Windows.Forms.Button();
-            this.openTrubleTicketButton = new System.Windows.Forms.Button();
-            this.exitButton = new System.Windows.Forms.Button();
-            this.treeView = new System.Windows.Forms.TreeView();
-            this.listTTDataGridView = new System.Windows.Forms.DataGridView();
-            this.exportToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.menuStrip.SuspendLayout();
-            this.statusStrip.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.splitContainer)).BeginInit();
-            this.splitContainer.Panel1.SuspendLayout();
-            this.splitContainer.Panel2.SuspendLayout();
-            this.splitContainer.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.listTTDataGridView)).BeginInit();
-            this.SuspendLayout();
+            System.Windows.Forms.TreeNode treeNode9 = new System.Windows.Forms.TreeNode("Статус ТТ", new System.Windows.Forms.TreeNode[] { treeNode5, treeNode6, treeNode7, treeNode8 });
+            System.Windows.Forms.TreeNode treeNode10 = new System.Windows.Forms.TreeNode("Лента ТТ", new System.Windows.Forms.TreeNode[] { treeNode1, treeNode2, treeNode3, treeNode4, treeNode9 });
+            menuStrip = new System.Windows.Forms.MenuStrip();
+            fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            exportToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            exitToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            userNameToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            logoutToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            refreshToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            statusStrip = new System.Windows.Forms.StatusStrip();
+            userNameToolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
+            loginToolStripStatusLabel = new System.Windows.Forms.ToolStripStatusLabel();
+            splitContainer = new System.Windows.Forms.SplitContainer();
+            editUserButton = new System.Windows.Forms.Button();
+            addTrubleTicketbutton = new System.Windows.Forms.Button();
+            openTrubleTicketButton = new System.Windows.Forms.Button();
+            exitButton = new System.Windows.Forms.Button();
+            treeView = new System.Windows.Forms.TreeView();
+            listTTDataGridView = new System.Windows.Forms.DataGridView();
+            menuStrip.SuspendLayout();
+            statusStrip.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)splitContainer).BeginInit();
+            splitContainer.Panel1.SuspendLayout();
+            splitContainer.Panel2.SuspendLayout();
+            splitContainer.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)listTTDataGridView).BeginInit();
+            SuspendLayout();
             // 
             // menuStrip
             // 
-            this.menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.fileToolStripMenuItem,
-            this.userNameToolStripMenuItem,
-            this.refreshToolStripMenuItem});
-            this.menuStrip.Location = new System.Drawing.Point(0, 0);
-            this.menuStrip.Name = "menuStrip";
-            this.menuStrip.Size = new System.Drawing.Size(982, 24);
-            this.menuStrip.TabIndex = 0;
-            this.menuStrip.Text = "menuStrip1";
+            menuStrip.ImageScalingSize = new System.Drawing.Size(24, 24);
+            menuStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { fileToolStripMenuItem, userNameToolStripMenuItem, refreshToolStripMenuItem });
+            menuStrip.Location = new System.Drawing.Point(0, 0);
+            menuStrip.Name = "menuStrip";
+            menuStrip.Padding = new System.Windows.Forms.Padding(9, 3, 0, 3);
+            menuStrip.Size = new System.Drawing.Size(1403, 35);
+            menuStrip.TabIndex = 0;
+            menuStrip.Text = "menuStrip1";
             // 
             // fileToolStripMenuItem
             // 
-            this.fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.exportToolStripMenuItem,
-            this.exitToolStripMenuItem});
-            this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
-            this.fileToolStripMenuItem.Size = new System.Drawing.Size(48, 20);
-            this.fileToolStripMenuItem.Text = "&Файл";
+            fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { exportToolStripMenuItem, exitToolStripMenuItem });
+            fileToolStripMenuItem.Name = "fileToolStripMenuItem";
+            fileToolStripMenuItem.Size = new System.Drawing.Size(69, 29);
+            fileToolStripMenuItem.Text = "&Файл";
+            // 
+            // exportToolStripMenuItem
+            // 
+            exportToolStripMenuItem.Name = "exportToolStripMenuItem";
+            exportToolStripMenuItem.Size = new System.Drawing.Size(181, 34);
+            exportToolStripMenuItem.Text = "&Экспорт";
+            exportToolStripMenuItem.Click += ExportToolStripMenuItem_Click;
             // 
             // exitToolStripMenuItem
             // 
-            this.exitToolStripMenuItem.Name = "exitToolStripMenuItem";
-            this.exitToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.exitToolStripMenuItem.Text = "&Выход";
-            this.exitToolStripMenuItem.Click += new System.EventHandler(this.ExitToolStripMenuItem_Click);
+            exitToolStripMenuItem.Name = "exitToolStripMenuItem";
+            exitToolStripMenuItem.Size = new System.Drawing.Size(181, 34);
+            exitToolStripMenuItem.Text = "&Выход";
+            exitToolStripMenuItem.Click += ExitToolStripMenuItem_Click;
             // 
             // userNameToolStripMenuItem
             // 
-            this.userNameToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.logoutToolStripMenuItem});
-            this.userNameToolStripMenuItem.Name = "userNameToolStripMenuItem";
-            this.userNameToolStripMenuItem.Size = new System.Drawing.Size(73, 20);
-            this.userNameToolStripMenuItem.Text = "userName";
+            userNameToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] { logoutToolStripMenuItem });
+            userNameToolStripMenuItem.Name = "userNameToolStripMenuItem";
+            userNameToolStripMenuItem.Size = new System.Drawing.Size(108, 29);
+            userNameToolStripMenuItem.Text = "userName";
             // 
             // logoutToolStripMenuItem
             // 
-            this.logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
-            this.logoutToolStripMenuItem.Size = new System.Drawing.Size(109, 22);
-            this.logoutToolStripMenuItem.Text = "&Выйти";
-            this.logoutToolStripMenuItem.Click += new System.EventHandler(this.LogoutToolStripMenuItem_Click);
+            logoutToolStripMenuItem.Name = "logoutToolStripMenuItem";
+            logoutToolStripMenuItem.Size = new System.Drawing.Size(164, 34);
+            logoutToolStripMenuItem.Text = "&Выйти";
+            logoutToolStripMenuItem.Click += LogoutToolStripMenuItem_Click;
             // 
             // refreshToolStripMenuItem
             // 
-            this.refreshToolStripMenuItem.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
-            this.refreshToolStripMenuItem.Name = "refreshToolStripMenuItem";
-            this.refreshToolStripMenuItem.Size = new System.Drawing.Size(121, 20);
-            this.refreshToolStripMenuItem.Text = "&Обновить таблицу";
-            this.refreshToolStripMenuItem.Click += new System.EventHandler(this.RefreshToolStripMenuItem_Click);
+            refreshToolStripMenuItem.Alignment = System.Windows.Forms.ToolStripItemAlignment.Right;
+            refreshToolStripMenuItem.Name = "refreshToolStripMenuItem";
+            refreshToolStripMenuItem.Size = new System.Drawing.Size(179, 29);
+            refreshToolStripMenuItem.Text = "&Обновить таблицу";
+            refreshToolStripMenuItem.Click += RefreshToolStripMenuItem_Click;
             // 
             // statusStrip
             // 
-            this.statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.userNameToolStripStatusLabel,
-            this.loginToolStripStatusLabel});
-            this.statusStrip.Location = new System.Drawing.Point(0, 634);
-            this.statusStrip.Name = "statusStrip";
-            this.statusStrip.Size = new System.Drawing.Size(982, 22);
-            this.statusStrip.TabIndex = 1;
-            this.statusStrip.Text = "statusStrip1";
+            statusStrip.ImageScalingSize = new System.Drawing.Size(24, 24);
+            statusStrip.Items.AddRange(new System.Windows.Forms.ToolStripItem[] { userNameToolStripStatusLabel, loginToolStripStatusLabel });
+            statusStrip.Location = new System.Drawing.Point(0, 1065);
+            statusStrip.Name = "statusStrip";
+            statusStrip.Padding = new System.Windows.Forms.Padding(1, 0, 20, 0);
+            statusStrip.Size = new System.Drawing.Size(1403, 28);
+            statusStrip.TabIndex = 1;
+            statusStrip.Text = "statusStrip1";
             // 
             // userNameToolStripStatusLabel
             // 
-            this.userNameToolStripStatusLabel.AutoSize = false;
-            this.userNameToolStripStatusLabel.BorderSides = ((System.Windows.Forms.ToolStripStatusLabelBorderSides)((((System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top) 
-            | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right) 
-            | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom)));
-            this.userNameToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
-            this.userNameToolStripStatusLabel.Name = "userNameToolStripStatusLabel";
-            this.userNameToolStripStatusLabel.Size = new System.Drawing.Size(150, 17);
-            this.userNameToolStripStatusLabel.Text = "Имя:";
-            this.userNameToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            userNameToolStripStatusLabel.AutoSize = false;
+            userNameToolStripStatusLabel.BorderSides = System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom;
+            userNameToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
+            userNameToolStripStatusLabel.Name = "userNameToolStripStatusLabel";
+            userNameToolStripStatusLabel.Size = new System.Drawing.Size(150, 21);
+            userNameToolStripStatusLabel.Text = "Имя:";
+            userNameToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // loginToolStripStatusLabel
             // 
-            this.loginToolStripStatusLabel.AutoSize = false;
-            this.loginToolStripStatusLabel.BorderSides = ((System.Windows.Forms.ToolStripStatusLabelBorderSides)((((System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top) 
-            | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right) 
-            | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom)));
-            this.loginToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
-            this.loginToolStripStatusLabel.Name = "loginToolStripStatusLabel";
-            this.loginToolStripStatusLabel.Size = new System.Drawing.Size(150, 17);
-            this.loginToolStripStatusLabel.Text = "Логин:";
-            this.loginToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            loginToolStripStatusLabel.AutoSize = false;
+            loginToolStripStatusLabel.BorderSides = System.Windows.Forms.ToolStripStatusLabelBorderSides.Left | System.Windows.Forms.ToolStripStatusLabelBorderSides.Top | System.Windows.Forms.ToolStripStatusLabelBorderSides.Right | System.Windows.Forms.ToolStripStatusLabelBorderSides.Bottom;
+            loginToolStripStatusLabel.BorderStyle = System.Windows.Forms.Border3DStyle.SunkenInner;
+            loginToolStripStatusLabel.Name = "loginToolStripStatusLabel";
+            loginToolStripStatusLabel.Size = new System.Drawing.Size(150, 21);
+            loginToolStripStatusLabel.Text = "Логин:";
+            loginToolStripStatusLabel.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
             // 
             // splitContainer
             // 
-            this.splitContainer.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.splitContainer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.splitContainer.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
-            this.splitContainer.IsSplitterFixed = true;
-            this.splitContainer.Location = new System.Drawing.Point(0, 24);
-            this.splitContainer.Name = "splitContainer";
+            splitContainer.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
+            splitContainer.Dock = System.Windows.Forms.DockStyle.Fill;
+            splitContainer.FixedPanel = System.Windows.Forms.FixedPanel.Panel1;
+            splitContainer.IsSplitterFixed = true;
+            splitContainer.Location = new System.Drawing.Point(0, 35);
+            splitContainer.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            splitContainer.Name = "splitContainer";
             // 
             // splitContainer.Panel1
             // 
-            this.splitContainer.Panel1.Controls.Add(this.editUserButton);
-            this.splitContainer.Panel1.Controls.Add(this.addTrubleTicketbutton);
-            this.splitContainer.Panel1.Controls.Add(this.openTrubleTicketButton);
-            this.splitContainer.Panel1.Controls.Add(this.exitButton);
-            this.splitContainer.Panel1.Controls.Add(this.treeView);
-            this.splitContainer.Panel1.Resize += new System.EventHandler(this.SplitContainer_Panel1_Resize);
+            splitContainer.Panel1.Controls.Add(editUserButton);
+            splitContainer.Panel1.Controls.Add(addTrubleTicketbutton);
+            splitContainer.Panel1.Controls.Add(openTrubleTicketButton);
+            splitContainer.Panel1.Controls.Add(exitButton);
+            splitContainer.Panel1.Controls.Add(treeView);
+            splitContainer.Panel1.Resize += SplitContainer_Panel1_Resize;
             // 
             // splitContainer.Panel2
             // 
-            this.splitContainer.Panel2.Controls.Add(this.listTTDataGridView);
-            this.splitContainer.Panel2.Resize += new System.EventHandler(this.SplitContainer_Panel2_Resize);
-            this.splitContainer.Size = new System.Drawing.Size(982, 610);
-            this.splitContainer.SplitterDistance = 168;
-            this.splitContainer.TabIndex = 2;
+            splitContainer.Panel2.Controls.Add(listTTDataGridView);
+            splitContainer.Panel2.Resize += SplitContainer_Panel2_Resize;
+            splitContainer.Size = new System.Drawing.Size(1403, 1030);
+            splitContainer.SplitterDistance = 240;
+            splitContainer.SplitterWidth = 6;
+            splitContainer.TabIndex = 2;
             // 
             // editUserButton
             // 
-            this.editUserButton.Location = new System.Drawing.Point(3, 493);
-            this.editUserButton.Name = "editUserButton";
-            this.editUserButton.Size = new System.Drawing.Size(158, 23);
-            this.editUserButton.TabIndex = 4;
-            this.editUserButton.Text = "&Изменить пользователя";
-            this.editUserButton.UseVisualStyleBackColor = true;
-            this.editUserButton.Click += new System.EventHandler(this.EditUserButton_Click);
+            editUserButton.Location = new System.Drawing.Point(4, 822);
+            editUserButton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            editUserButton.Name = "editUserButton";
+            editUserButton.Size = new System.Drawing.Size(226, 38);
+            editUserButton.TabIndex = 4;
+            editUserButton.Text = "&Изменить пользователя";
+            editUserButton.UseVisualStyleBackColor = true;
+            editUserButton.Click += EditUserButton_Click;
             // 
             // addTrubleTicketbutton
             // 
-            this.addTrubleTicketbutton.Location = new System.Drawing.Point(3, 551);
-            this.addTrubleTicketbutton.Name = "addTrubleTicketbutton";
-            this.addTrubleTicketbutton.Size = new System.Drawing.Size(158, 23);
-            this.addTrubleTicketbutton.TabIndex = 3;
-            this.addTrubleTicketbutton.Text = "&Создать заявку";
-            this.addTrubleTicketbutton.UseVisualStyleBackColor = true;
-            this.addTrubleTicketbutton.Click += new System.EventHandler(this.AddTrubleTicketbutton_Click);
+            addTrubleTicketbutton.Location = new System.Drawing.Point(4, 918);
+            addTrubleTicketbutton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            addTrubleTicketbutton.Name = "addTrubleTicketbutton";
+            addTrubleTicketbutton.Size = new System.Drawing.Size(226, 38);
+            addTrubleTicketbutton.TabIndex = 3;
+            addTrubleTicketbutton.Text = "&Создать заявку";
+            addTrubleTicketbutton.UseVisualStyleBackColor = true;
+            addTrubleTicketbutton.Click += AddTrubleTicketbutton_Click;
             // 
             // openTrubleTicketButton
             // 
-            this.openTrubleTicketButton.Location = new System.Drawing.Point(3, 522);
-            this.openTrubleTicketButton.Name = "openTrubleTicketButton";
-            this.openTrubleTicketButton.Size = new System.Drawing.Size(158, 23);
-            this.openTrubleTicketButton.TabIndex = 2;
-            this.openTrubleTicketButton.Text = "&Открыть ТТ";
-            this.openTrubleTicketButton.UseVisualStyleBackColor = true;
-            this.openTrubleTicketButton.Click += new System.EventHandler(this.OpenTrubleTicketButton_Click);
+            openTrubleTicketButton.Location = new System.Drawing.Point(4, 870);
+            openTrubleTicketButton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            openTrubleTicketButton.Name = "openTrubleTicketButton";
+            openTrubleTicketButton.Size = new System.Drawing.Size(226, 38);
+            openTrubleTicketButton.TabIndex = 2;
+            openTrubleTicketButton.Text = "&Открыть ТТ";
+            openTrubleTicketButton.UseVisualStyleBackColor = true;
+            openTrubleTicketButton.Click += OpenTrubleTicketButton_Click;
             // 
             // exitButton
             // 
-            this.exitButton.Location = new System.Drawing.Point(3, 580);
-            this.exitButton.Name = "exitButton";
-            this.exitButton.Size = new System.Drawing.Size(158, 23);
-            this.exitButton.TabIndex = 1;
-            this.exitButton.Text = "&Выход";
-            this.exitButton.UseVisualStyleBackColor = true;
-            this.exitButton.Click += new System.EventHandler(this.ExitToolStripMenuItem_Click);
+            exitButton.Location = new System.Drawing.Point(4, 967);
+            exitButton.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            exitButton.Name = "exitButton";
+            exitButton.Size = new System.Drawing.Size(226, 38);
+            exitButton.TabIndex = 1;
+            exitButton.Text = "&Выход";
+            exitButton.UseVisualStyleBackColor = true;
+            exitButton.Click += ExitToolStripMenuItem_Click;
             // 
             // treeView
             // 
-            this.treeView.Location = new System.Drawing.Point(0, 0);
-            this.treeView.Name = "treeView";
+            treeView.Location = new System.Drawing.Point(0, 0);
+            treeView.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            treeView.Name = "treeView";
             treeNode1.Name = "allTrubleTicket";
             treeNode1.Text = "Все ТТ";
             treeNode2.Name = "openTrubleTicket";
@@ -249,63 +246,58 @@
             treeNode9.Text = "Статус ТТ";
             treeNode10.Name = "trubleTicketlist";
             treeNode10.Text = "Лента ТТ";
-            this.treeView.Nodes.AddRange(new System.Windows.Forms.TreeNode[] {
-            treeNode10});
-            this.treeView.Size = new System.Drawing.Size(166, 449);
-            this.treeView.TabIndex = 0;
-            this.treeView.AfterSelect += new System.Windows.Forms.TreeViewEventHandler(this.TreeView_AfterSelect);
+            treeView.Nodes.AddRange(new System.Windows.Forms.TreeNode[] { treeNode10 });
+            treeView.Size = new System.Drawing.Size(235, 746);
+            treeView.TabIndex = 0;
+            treeView.AfterSelect += TreeView_AfterSelect;
             // 
             // listTTDataGridView
             // 
-            this.listTTDataGridView.AllowUserToAddRows = false;
-            this.listTTDataGridView.AllowUserToDeleteRows = false;
-            this.listTTDataGridView.AllowUserToResizeRows = false;
-            this.listTTDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
-            this.listTTDataGridView.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.RaisedHorizontal;
-            this.listTTDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.listTTDataGridView.Location = new System.Drawing.Point(0, 0);
-            this.listTTDataGridView.MultiSelect = false;
-            this.listTTDataGridView.Name = "listTTDataGridView";
-            this.listTTDataGridView.ReadOnly = true;
-            this.listTTDataGridView.RowHeadersVisible = false;
-            this.listTTDataGridView.RowTemplate.Height = 25;
-            this.listTTDataGridView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
-            this.listTTDataGridView.Size = new System.Drawing.Size(811, 588);
-            this.listTTDataGridView.TabIndex = 0;
-            this.listTTDataGridView.DoubleClick += new System.EventHandler(this.ListTTDataGridView_DoubleClick);
-            // 
-            // exportToolStripMenuItem
-            // 
-            this.exportToolStripMenuItem.Name = "exportToolStripMenuItem";
-            this.exportToolStripMenuItem.Size = new System.Drawing.Size(180, 22);
-            this.exportToolStripMenuItem.Text = "&Экспорт";
-            this.exportToolStripMenuItem.Click += new System.EventHandler(this.ExportToolStripMenuItem_Click);
+            listTTDataGridView.AllowUserToAddRows = false;
+            listTTDataGridView.AllowUserToDeleteRows = false;
+            listTTDataGridView.AllowUserToResizeRows = false;
+            listTTDataGridView.AutoSizeColumnsMode = System.Windows.Forms.DataGridViewAutoSizeColumnsMode.DisplayedCells;
+            listTTDataGridView.CellBorderStyle = System.Windows.Forms.DataGridViewCellBorderStyle.RaisedHorizontal;
+            listTTDataGridView.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
+            listTTDataGridView.Location = new System.Drawing.Point(0, 0);
+            listTTDataGridView.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            listTTDataGridView.MultiSelect = false;
+            listTTDataGridView.Name = "listTTDataGridView";
+            listTTDataGridView.ReadOnly = true;
+            listTTDataGridView.RowHeadersVisible = false;
+            listTTDataGridView.RowHeadersWidth = 62;
+            listTTDataGridView.RowTemplate.Height = 25;
+            listTTDataGridView.SelectionMode = System.Windows.Forms.DataGridViewSelectionMode.FullRowSelect;
+            listTTDataGridView.Size = new System.Drawing.Size(1159, 980);
+            listTTDataGridView.TabIndex = 0;
+            listTTDataGridView.DoubleClick += ListTTDataGridView_DoubleClick;
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
-            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(982, 656);
-            this.Controls.Add(this.splitContainer);
-            this.Controls.Add(this.statusStrip);
-            this.Controls.Add(this.menuStrip);
-            this.MainMenuStrip = this.menuStrip;
-            this.Name = "MainForm";
-            this.ShowIcon = false;
-            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
-            this.Text = "HelpDesk";
-            this.Load += new System.EventHandler(this.MainForm_Load);
-            this.menuStrip.ResumeLayout(false);
-            this.menuStrip.PerformLayout();
-            this.statusStrip.ResumeLayout(false);
-            this.statusStrip.PerformLayout();
-            this.splitContainer.Panel1.ResumeLayout(false);
-            this.splitContainer.Panel2.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.splitContainer)).EndInit();
-            this.splitContainer.ResumeLayout(false);
-            ((System.ComponentModel.ISupportInitialize)(this.listTTDataGridView)).EndInit();
-            this.ResumeLayout(false);
-            this.PerformLayout();
+            AutoScaleDimensions = new System.Drawing.SizeF(10F, 25F);
+            AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            ClientSize = new System.Drawing.Size(1403, 1093);
+            Controls.Add(splitContainer);
+            Controls.Add(statusStrip);
+            Controls.Add(menuStrip);
+            MainMenuStrip = menuStrip;
+            Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
+            Name = "MainForm";
+            ShowIcon = false;
+            StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            Text = "HelpDesk";
+            Load += MainForm_Load;
+            menuStrip.ResumeLayout(false);
+            menuStrip.PerformLayout();
+            statusStrip.ResumeLayout(false);
+            statusStrip.PerformLayout();
+            splitContainer.Panel1.ResumeLayout(false);
+            splitContainer.Panel2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)splitContainer).EndInit();
+            splitContainer.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)listTTDataGridView).EndInit();
+            ResumeLayout(false);
+            PerformLayout();
 
         }
 

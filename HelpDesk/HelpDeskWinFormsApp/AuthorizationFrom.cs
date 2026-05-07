@@ -7,7 +7,7 @@ namespace HelpDeskWinFormsApp
 {
     public partial class AuthorizationFrom : Form
     {
-        public bool RegistrationChoice = false;
+        public bool RegistrationChoice { get; private set; } = false;
         private readonly IProvider provider;
 
         public AuthorizationFrom(IProvider provider)
@@ -24,15 +24,15 @@ namespace HelpDeskWinFormsApp
 
         private void AuthorizationFrom_FormClosing(object sender, FormClosingEventArgs e)
         {
-            if (DialogResult == DialogResult.Cancel)
+            if (DialogResult == DialogResult.Cancel ||
+                e.CloseReason == CloseReason.UserClosing)
             {
                 return;
             }
 
-            if (!provider.IsCorrectLoginPassword(LoginTextBox.Text, PasswordTextBox.Text))
+            if (!ValidateUser())
             {
                 e.Cancel = true;
-                MessageBox.Show("Неверный логин или пароль", "Ошибка", MessageBoxButtons.OK, MessageBoxIcon.Error);
             }
         }
 
@@ -74,6 +74,51 @@ namespace HelpDeskWinFormsApp
         private void ExitToolStripMenuItem_Click(object sender, EventArgs e)
         {
             Environment.Exit(0);
+        }
+
+        private bool ValidateUser()
+        {
+            if (string.IsNullOrWhiteSpace(LoginTextBox.Text))
+            {
+                ShowValidationError("Введите логин", LoginTextBox);
+                return false;
+            }
+
+            if (LoginTextBox.Text.Contains(' '))
+            {
+                ShowValidationError("Логин не должен содержать пробелы", LoginTextBox);
+                return false;
+            }
+
+            if (LoginTextBox.Text.Trim().Length > 50)
+            {
+                ShowValidationError("Логин слишком длинный (максимум 50 символов)", LoginTextBox);
+                return false;
+            }
+
+            if (string.IsNullOrWhiteSpace(PasswordTextBox.Text))
+            {
+                ShowValidationError("Введите пароль", PasswordTextBox);
+                return false;
+            }
+
+            if (!provider.IsCorrectLoginPassword(LoginTextBox.Text.Trim(), PasswordTextBox.Text))
+            {
+                MessageBox.Show("Неверный логин или пароль", "Ошибка",
+                    MessageBoxButtons.OK, MessageBoxIcon.Error);
+                PasswordTextBox.Clear();
+                PasswordTextBox.Focus();
+                return false;
+            }
+
+            return true;
+        }
+
+        private static void ShowValidationError(string message, Control controlToFocus)
+        {
+            MessageBox.Show(message, "Ошибка",
+                MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            controlToFocus.Focus();
         }
     }
 }

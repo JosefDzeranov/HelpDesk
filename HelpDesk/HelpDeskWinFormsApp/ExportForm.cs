@@ -12,10 +12,10 @@ namespace HelpDeskWinFormsApp
 {
     public partial class ExportForm : Form
     {
-        private List<string> statusFilter = new List<string>();
+        private readonly List<string> statusFilter = new();
         private bool successfullyExport = false;
         private DialogResult exportFileDialogResult = DialogResult.Cancel;
-        private bool isSupport = false;
+        private readonly bool isSupport = false;
         private readonly IProvider provider;
 
         public ExportForm(bool isSupport, IProvider provider)
@@ -61,7 +61,7 @@ namespace HelpDeskWinFormsApp
             var allTrubleTickets = provider.GetAllTrubleTickets();
             var trubleTickets = new List<TrubleTicket>();
 
-            foreach ( var tt in allTrubleTickets)
+            foreach (var tt in allTrubleTickets)
             {
                 if (tt.Created >= startDateTimePicker.Value && tt.Created <= endDateTimePicker.Value)
                 {
@@ -78,7 +78,7 @@ namespace HelpDeskWinFormsApp
                 {
                     var tempTrubleTickets = new List<TrubleTicket>();
 
-                    foreach( var tt in trubleTickets)
+                    foreach (var tt in trubleTickets)
                     {
                         if (tt.Status == statusFilterComboBox.Text)
                         {
@@ -154,7 +154,7 @@ namespace HelpDeskWinFormsApp
 
             progressBar.Maximum = rowsCount;
 
-            using (StreamWriter sw = new StreamWriter(exportFile, false, Encoding.UTF8))
+            using (StreamWriter sw = new(exportFile, false, Encoding.UTF8))
             {
                 sw.Write("\"Id\";");
                 sw.Write("\"IsSolved\";");
@@ -195,54 +195,52 @@ namespace HelpDeskWinFormsApp
 
             progressBar.Maximum = userCount;
 
-            using (StreamWriter sw = new StreamWriter(exportFile, false, Encoding.UTF8))
+            using StreamWriter sw = new(exportFile, false, Encoding.UTF8);
+            sw.Write("\"Id\";");
+            sw.Write("\"Name\";");
+            sw.Write("\"Login\";");
+            sw.Write("\"Email\";");
+            sw.Write("\"Discriminator\"");
+
+            if (!onlyClients)
             {
-                sw.Write("\"Id\";");
-                sw.Write("\"Name\";");
-                sw.Write("\"Login\";");
-                sw.Write("\"Email\";");
-                sw.Write("\"Discriminator\"");
+                sw.Write(";\"Function\";");
+                sw.Write("\"Department\"\r\n");
+            }
+            else
+            {
+                sw.Write("\r\n");
+            }
+
+            for (int i = 0; i < userCount; i++)
+            {
+                var isEmployee = users[i].IsEmployee;
+
+                progressBar.Value = i;
+                progressBar.PerformStep();
+
+                sw.Write("\"" + users[i].Id + "\";");
+                sw.Write("\"" + users[i].Name + "\";");
+                sw.Write("\"" + users[i].Login + "\";");
+                sw.Write("\"" + users[i].Email + "\";");
+                sw.Write(isEmployee ? "\"Сотрудник\"" : "\"Клиент\"");
 
                 if (!onlyClients)
                 {
-                    sw.Write(";\"Function\";");
-                    sw.Write("\"Department\"\r\n");
+                    if (isEmployee)
+                    {
+                        sw.Write(";");
+                        sw.Write("\"" + users[i].Function + "\";");
+                        sw.Write("\"" + users[i].Department + "\"\r\n");
+                    }
+                    else
+                    {
+                        sw.Write(";\"\";\"\"\r\n");
+                    }
                 }
                 else
                 {
                     sw.Write("\r\n");
-                }
-
-                for (int i = 0; i < userCount; i++)
-                {
-                    var isEmployee = users[i].IsEmployee;
-
-                    progressBar.Value = i;
-                    progressBar.PerformStep();
-
-                    sw.Write("\"" + users[i].Id + "\";");
-                    sw.Write("\"" + users[i].Name + "\";");
-                    sw.Write("\"" + users[i].Login + "\";");
-                    sw.Write("\"" + users[i].Email + "\";");
-                    sw.Write(isEmployee ? "\"Сотрудник\"" : "\"Клиент\"");
-
-                    if (!onlyClients)
-                    {
-                        if (isEmployee)
-                        {
-                            sw.Write(";");
-                            sw.Write("\"" + users[i].Function + "\";");
-                            sw.Write("\"" + users[i].Department + "\"\r\n");
-                        }
-                        else
-                        {
-                            sw.Write(";\"\";\"\"\r\n");
-                        }
-                    }
-                    else
-                    {
-                        sw.Write("\r\n");
-                    }
                 }
             }
         }

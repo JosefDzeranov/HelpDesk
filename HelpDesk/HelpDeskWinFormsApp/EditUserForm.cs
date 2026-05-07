@@ -7,8 +7,8 @@ namespace HelpDeskWinFormsApp
 {
     public partial class EditUserForm : Form
     {
-        int userId;
-        User user;
+        private readonly int userId;
+        private User user;
         private readonly IProvider provider;
 
         public EditUserForm(int userId, IProvider provider)
